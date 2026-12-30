@@ -9,7 +9,14 @@
 - **ai-hub (هنا):** الدليل، والقواعد المشتركة في `shared/rules.md`.
 - **[ai-project-template](https://github.com/SoloGhub/ai-project-template):** القالب. أي مشروع جديد بيتعمل منه.
 
-كل مشروع ريبو لوحده. GitHub مفيهوش فولدرات تجمع الريبوهات (ثانوي)، فالترتيب هنا بالأسماء.
+GitHub مفيهوش فولدرات تجمع الريبوهات (ثانوي)، فالترتيب بالنوع:
+
+- **الـ AI:** `ai-hub` والقالب، public.
+- **الشغل:** ريبو واحد اسمه `work`، private، وكل مشروع فولدر جواه.
+- **المواقع:** [sites](https://github.com/SoloGhub/sites)، public، فيه لينكات المواقع كلها في مكان واحد.
+- **أي حاجة تانية:** ريبو لوحده من القالب.
+
+لينك الموقع مربوط باسم الريبو اللي طالع منه (رسمي). عشان كده الريبو ده ما يتغيرش اسمه ويفضل public، والتعديل يحصل في `work` ويتنشر منه بموافقة Solo.
 
 ## ابدأ مشروع جديد
 
@@ -70,6 +77,7 @@
 
 رسمي:
 
+- [المواقع على GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages)
 - [القوالب على GitHub](https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-repository-from-a-template)
 - [صلاحيات التطبيقات على GitHub](https://docs.github.com/en/apps/using-github-apps/reviewing-and-modifying-installed-github-apps)
 - [Tokens على GitHub](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens)
